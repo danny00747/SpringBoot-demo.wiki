@@ -16,7 +16,6 @@ With the idea of merging the best features of the two (see this [NIST paper][nis
       <th><a href="#actions-and-action-attributes">Actions</a></th>
       <th><a href="#resources-and-resource-attributes">Resources</a></th>
       <th><a href="#checking-permissions-and-filtering-attributes">Permissions</a></th>
-      <th><a href="#defining-all-grants-at-once">More</a></th>
       <th><a href="https://github.com/onury/accesscontrol/blob/master/docs/FAQ.md">F.A.Q.</a></th>
       <th><a href="https://onury.io/accesscontrol?api=ac">API Reference</a></th>
     </tr>
